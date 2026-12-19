@@ -193,7 +193,7 @@ jobs:
           echo "Wrote ${outs[*]}: $(wc -l < "$work/components.tsv") components, $(cut -f1 "$work/texts.tsv" | sort -u | wc -l) distinct texts." >> "$GITHUB_STEP_SUMMARY"
       - name: Scan for vulnerabilities
         id: scan
-        uses: anchore/scan-action@v7.4.2
+        uses: anchore/scan-action@v7.4.3
         with:
           sbom: ${{ inputs.output }}
           fail-build: false
